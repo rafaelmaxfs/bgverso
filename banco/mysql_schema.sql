@@ -1,9 +1,3 @@
--- =====================================================================
--- BGVerso - esquema MySQL (MySQL 8.0+)
--- Executar numa instância MySQL nova, por exemplo:
---   mysql -u root -p < banco/mysql_schema.sql
--- =====================================================================
-
 CREATE DATABASE IF NOT EXISTS bgverso CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE bgverso;
 
